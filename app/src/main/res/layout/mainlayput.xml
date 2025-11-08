@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/szövegkep"
+        android:layout_width="107dp"
+        android:layout_height="31dp"
+        android:text="legutóbbi kép"
+        app:layout_constraintBottom_toTopOf="@+id/imageView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.167"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/palantaszamszöveg"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <TextView
+        android:id="@+id/paratartalomszöveg"
+        android:layout_width="107dp"
+        android:layout_height="31dp"
+        android:layout_marginStart="80dp"
+        android:text="Páratartalom"
+        app:layout_constraintBottom_toTopOf="@+id/talajszoveg"
+        app:layout_constraintEnd_toStartOf="@+id/ada1"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.922" />
+
+    <TextView
+        android:id="@+id/ada2"
+        android:layout_width="107dp"
+        android:layout_height="31dp"
+        android:text="d"
+        app:layout_constraintBottom_toTopOf="@+id/ada4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.661"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.923" />
+
+    <TextView
+        android:id="@+id/palantaszamszöveg"
+        android:layout_width="107dp"
+        android:layout_height="31dp"
+        android:text="palánták száma:"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/palantakszam"
+        app:layout_constraintHorizontal_bias="0.861"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.348" />
+
+    <TextView
+        android:id="@+id/legutszoveg"
+        android:layout_width="107dp"
+        android:layout_height="31dp"
+        android:layout_marginStart="80dp"
+        android:text="Legutóbbi adat"
+        app:layout_constraintBottom_toTopOf="@+id/palantaszamszöveg"
+        app:layout_constraintEnd_toStartOf="@+id/ada3"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.948" />
+
+    <TextView
+        android:id="@+id/ada1"
+        android:layout_width="107dp"
+        android:layout_height="31dp"
+        android:text="c"
+        app:layout_constraintBottom_toTopOf="@+id/ada2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.661"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.92" />
+
+    <TextView
+        android:id="@+id/palantakszam"
+        android:layout_width="107dp"
+        android:layout_height="31dp"
+        android:text="vár"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.661"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.348" />
+
+    <TextView
+        android:id="@+id/homszoveg"
+        android:layout_width="107dp"
+        android:layout_height="31dp"
+        android:layout_marginStart="80dp"
+        android:text="Hőmérséklet"
+        app:layout_constraintBottom_toTopOf="@+id/legutszoveg"
+        app:layout_constraintEnd_toStartOf="@+id/ada4"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.947" />
+
+    <TextView
+        android:id="@+id/talajszoveg"
+        android:layout_width="107dp"
+        android:layout_height="31dp"
+        android:layout_marginStart="80dp"
+        android:text="Talajnedvesség"
+        app:layout_constraintBottom_toTopOf="@+id/homszoveg"
+        app:layout_constraintEnd_toStartOf="@+id/ada2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.923" />
+
+    <TextView
+        android:id="@+id/ada4"
+        android:layout_width="107dp"
+        android:layout_height="31dp"
+        android:text="i"
+        app:layout_constraintBottom_toTopOf="@+id/ada3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.661"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.947" />
+
+    <TextView
+        android:id="@+id/ada3"
+        android:layout_width="107dp"
+        android:layout_height="31dp"
+        android:text="a"
+        app:layout_constraintBottom_toTopOf="@+id/palantakszam"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.661"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.948" />
+
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="267dp"
+        android:layout_height="49dp"
+        android:text="Átváltás a programozáshoz"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.416"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.023" />
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="308dp"
+        android:layout_height="305dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/palantaszamszöveg"
+        tools:src="@tools:sample/avatars" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
